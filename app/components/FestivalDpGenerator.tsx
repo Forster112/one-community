@@ -1724,7 +1724,7 @@ export default function FestivalDpGenerator() {
 
               <p className="text-[11px] font-bold text-center text-[#03134F] mt-3">
                 Share on Instagram, LinkedIn, X &amp; WhatsApp with{" "}
-                <span className="text-[#0452F0]">#ALXOneCommunity</span> and tag{" "}
+                <span className="text-[#0452F0]">#ALXOneCommunityFest</span> and tag{" "}
                 <span className="text-[#0452F0]">@alxnigeria</span>!
               </p>
             </div>

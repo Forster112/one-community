@@ -35,6 +35,30 @@ interface FestivalEvent {
 
 const FESTIVAL_EVENTS: FestivalEvent[] = [
   {
+    id: "end-of-year",
+    title: "End-of-Year Christmas Party",
+    categoryKey: "celebration",
+    categoryBadge: "CULTURE & IMPACT • NIGERIA",
+    dayOfWeek: "SAT",
+    date: "12 DEC",
+    time: "12:00 PM WAT",
+    format: "IN PERSON",
+    location: "Different Locations",
+    speaker: "ALX Nigeria Community Chapters",
+    speakerRole: "Regional Meetups & Festive Celebration",
+    flierHeadline:
+      "Have fun, network, look back on the year and plan the next with the community.",
+    description:
+      "Close out the year in unforgettable style! Connect face-to-face with learners, alumni and friends across different regional locations for music, games, reflections on 2026 milestones, and bold plans for the new year.",
+    legacyPointsText:
+      "Earn 50 Legacy Points for attending in person • T&Cs Apply",
+    flierSrc: "/images/end-of-year.png",
+    flierAlt: "End-of-Year Christmas Party event flier",
+    registrationUrl: "https://alx.ng/end-of-year",
+    ctaLabel: "Register for End of Year Party",
+    accentColor: "green",
+  },
+  {
     id: "tea-talk",
     title: "Tea Talk: Tech and the Creative Industry",
     categoryKey: "entrepreneurship",
@@ -58,30 +82,6 @@ const FESTIVAL_EVENTS: FestivalEvent[] = [
     registrationUrl: "https://alx.ng/tea-talk",
     ctaLabel: "Register for Tea Talk",
     accentColor: "gold",
-  },
-  {
-    id: "end-of-year",
-    title: "End-of-Year Christmas Party",
-    categoryKey: "celebration",
-    categoryBadge: "CULTURE & IMPACT • NIGERIA",
-    dayOfWeek: "SAT",
-    date: "12 DEC",
-    time: "12:00 PM WAT",
-    format: "IN PERSON",
-    location: "Different Locations",
-    speaker: "ALX Nigeria Community Chapters",
-    speakerRole: "Regional Meetups & Festive Celebration",
-    flierHeadline:
-      "Have fun, network, look back on the year and plan the next with the community.",
-    description:
-      "Close out the year in unforgettable style! Connect face-to-face with learners, alumni and friends across different regional locations for music, games, reflections on 2026 milestones, and bold plans for the new year.",
-    legacyPointsText:
-      "Earn 50 Legacy Points for attending in person • T&Cs Apply",
-    flierSrc: "/images/end-of-year.png",
-    flierAlt: "End-of-Year Christmas Party event flier",
-    registrationUrl: "https://alx.ng/end-of-year",
-    ctaLabel: "Register for End of Year Party",
-    accentColor: "green",
   },
   {
     id: "pitch-deck",
